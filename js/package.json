@@ -1,0 +1,17 @@
+{
+  "name": "@hop/upgrade",
+  "version": "0.1.0",
+  "description": "Self-upgrade logic for hop family CLIs — ESM edition",
+  "type": "module",
+  "main": "./upgrade.js",
+  "exports": {
+    ".": "./upgrade.js"
+  },
+  "files": [
+    "upgrade.js"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
