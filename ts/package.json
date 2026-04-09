@@ -15,6 +15,11 @@
       "types": "./dist/commander.d.ts"
     }
   },
+  "typesVersions": {
+    "*": {
+      "commander": ["./dist/commander.d.ts"]
+    }
+  },
   "files": [
     "dist"
   ],
