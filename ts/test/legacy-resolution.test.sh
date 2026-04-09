@@ -10,7 +10,7 @@ set -euo pipefail
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 PKG_ROOT=$(cd "$HERE/.." && pwd)
-TMP=$(mktemp -d)
+TMP=$(mktemp -d 2>/dev/null || mktemp -d -t legacy-resolution.XXXXXX)
 trap 'rm -rf "$TMP"' EXIT
 
 cd "$TMP"
